@@ -19,14 +19,14 @@ export default function ContactForm({ addContact }) {
       validationSchema={ContactSchema}
       onSubmit={handleSubmit}
     >
-      <Form>
+      <Form className={css.form}>
         <label>Name</label>
-        <Field name="name" />
-        <ErrorMessage name="name" component="div" />
+        <Field name="name" className={css.input} />
+        <ErrorMessage name="name" component="div" className={css.error} />
 
         <label>Number</label>
-        <Field name="number" />
-        <ErrorMessage name="number" component="div" />
+        <Field name="number" className={css.input} />
+        <ErrorMessage name="number" component="div" className={css.error} />
 
         <button type="submit">Add contact</button>
       </Form>
