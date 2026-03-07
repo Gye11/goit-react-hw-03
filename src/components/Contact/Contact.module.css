@@ -4,13 +4,17 @@
   align-items: center;
 
   border: 1px solid black;
-  padding: 8px;
   border-radius: 6px;
 
-  width: 180px;
+  padding: 10px 14px;
+
+  width: 240px;
+  height: 65px;
 }
 
 .info {
   display: flex;
   flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
 }
