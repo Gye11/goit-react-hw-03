@@ -1,5 +1,6 @@
 import { Formik, Form, Field, ErrorMessage } from "formik";
 import * as Yup from "yup";
+import css from "./ContactForm.module.css";
 
 const ContactSchema = Yup.object().shape({
   name: Yup.string().min(3).max(50).required(),

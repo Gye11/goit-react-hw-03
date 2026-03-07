@@ -1,0 +1,19 @@
+.form {
+  border: 1px solid black;
+  padding: 15px;
+  width: 250px;
+  margin-bottom: 20px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input {
+  padding: 5px;
+}
+
+.error {
+  color: red;
+  font-size: 12px;
+}
